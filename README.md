@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile.svg" width="100%" alt="CH4PLO, software developer and creator of ARKON. Its code drawn as a 3D city, its pipeline, the film FÔLEGO, milestones and stack.">
+  <img src="./assets/profile.svg" width="100%" alt="CH4PLO, software developer and creator of ARKON. Its code drawn as a 3D city, its pipeline, the film FÔLEGO and milestones.">
 </p>
 
 # ARKON
