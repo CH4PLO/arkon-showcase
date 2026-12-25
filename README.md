@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/studio.svg" width="100%" alt="CH4PLO. A film timeline builds itself: 50k+ lines of Python in 400+ files, 1,048 automated tests, 35 of 35 shots exported.">
+  <img src="./assets/profile.svg" width="100%" alt="CH4PLO, software developer and creator of ARKON. Its code drawn as a 3D city, its pipeline, the film FÔLEGO, milestones and stack.">
 </p>
 
 # ARKON
@@ -18,12 +18,6 @@ It runs in the browser, on a personal machine.
 - **Scenes stay alive.** Camera, light and acting are keyframes, so any shot can change after it is filmed.
 - **Automatic review.** Finds black frames, audio peaks and static moments, with the exact timecode.
 - **Memory between films.** What failed once is kept, so the next production starts ahead.
-
-## Architecture
-
-<p align="center">
-  <img src="./assets/architecture.svg" width="100%" alt="Direct: orchestrator, Telegram assistant, analytics. Produce: voice engine, media engine, asset engine. Animate: studio, reviewer, memory. Protect: approval gate, secrets, sandbox.">
-</p>
 
 ## FÔLEGO
 
