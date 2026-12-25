@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile.svg" width="100%" alt="CH4PLO, software developer and creator of ARKON. Its code drawn as a 3D city, its pipeline, the film FÔLEGO and milestones.">
+  <img src="./assets/arkon-editor.jpg" width="100%" alt="The ARKON studio, with preview, terminal, keyframes and a 35-shot timeline.">
 </p>
 
 # ARKON
@@ -10,10 +10,6 @@ This repository holds its public material. The source is private and in active d
 ## The studio
 
 It runs in the browser, on a personal machine.
-
-<p align="center">
-  <img src="./assets/arkon-editor.jpg" width="100%" alt="The ARKON studio exporting a 35-shot film, with preview, terminal, keyframes and timeline.">
-</p>
 
 - **Scenes stay alive.** Camera, light and acting are keyframes, so any shot can change after it is filmed.
 - **Automatic review.** Finds black frames, audio peaks and static moments, with the exact timecode.
